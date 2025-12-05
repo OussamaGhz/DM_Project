@@ -1,5 +1,7 @@
 # Clustering Comparison Workbench (TP4)
 
+## Student: Ghazi Oussama Soheib 
+
 An interactive Streamlit dashboard that lets you upload any CSV dataset, configure multiple clustering algorithms, and compare their performance visually and quantitatively for practical data mining labs.
 
 ## Features
